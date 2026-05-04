@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="MBGold.Application/MBGold.Application.csproj" />
+  <Project Path="MBGold.Domain/MBGold.Domain.csproj" />
+  <Project Path="MBGold.Infrastructure/MBGold.Infrastructure.csproj" />
+  <Project Path="MBGold.WebApi/MBGold.WebApi.csproj" />
+</Solution>
